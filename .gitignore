@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+plots/*.png
+.pytest_cache/
